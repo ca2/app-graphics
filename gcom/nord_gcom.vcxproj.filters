@@ -1,15 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <ItemGroup>
-    <Filter Include="Header Files">
-      <UniqueIdentifier>{028725bd-bbe2-4799-b7fd-b7f6c9287f52}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Header Files\backimpact">
-      <UniqueIdentifier>{4b6ef0ce-edb0-4e4f-8f09-08ee2185e985}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Header Files\gcom">
-      <UniqueIdentifier>{a095e6a4-b7f6-42b5-b880-138df9033f74}</UniqueIdentifier>
-    </Filter>
     <Filter Include="Source Files">
       <UniqueIdentifier>{ef7ed755-1394-4c9f-8d3e-181f936f4dd0}</UniqueIdentifier>
     </Filter>
@@ -22,76 +13,76 @@
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="platform.h">
-      <Filter>Header Files</Filter>
+      <Filter>Source Files</Filter>
     </ClInclude>
     <ClInclude Include="gcom\impact.h">
-      <Filter>Header Files\gcom</Filter>
+      <Filter>Source Files\gcom</Filter>
     </ClInclude>
     <ClInclude Include="gcom\util.h">
-      <Filter>Header Files\gcom</Filter>
+      <Filter>Source Files\gcom</Filter>
     </ClInclude>
     <ClInclude Include="gcom\space_util.h">
-      <Filter>Header Files\gcom</Filter>
+      <Filter>Source Files\gcom</Filter>
     </ClInclude>
     <ClInclude Include="gcom\space.h">
-      <Filter>Header Files\gcom</Filter>
+      <Filter>Source Files\gcom</Filter>
     </ClInclude>
     <ClInclude Include="gcom\slide_drawer.h">
-      <Filter>Header Files\gcom</Filter>
+      <Filter>Source Files\gcom</Filter>
     </ClInclude>
     <ClInclude Include="gcom\slide.h">
-      <Filter>Header Files\gcom</Filter>
+      <Filter>Source Files\gcom</Filter>
     </ClInclude>
     <ClInclude Include="gcom\pixel_explosion.h">
-      <Filter>Header Files\gcom</Filter>
+      <Filter>Source Files\gcom</Filter>
     </ClInclude>
     <ClInclude Include="gcom\double3d_point.h">
-      <Filter>Header Files\gcom</Filter>
+      <Filter>Source Files\gcom</Filter>
     </ClInclude>
     <ClInclude Include="gcom\_gcom.h">
-      <Filter>Header Files\gcom</Filter>
+      <Filter>Source Files\gcom</Filter>
     </ClInclude>
     <ClInclude Include="gcom\_const.h">
-      <Filter>Header Files\gcom</Filter>
+      <Filter>Source Files\gcom</Filter>
     </ClInclude>
     <ClInclude Include="gcom\_.h">
-      <Filter>Header Files\gcom</Filter>
+      <Filter>Source Files\gcom</Filter>
     </ClInclude>
     <ClInclude Include="backimpact\visual_effect.h">
-      <Filter>Header Files\backimpact</Filter>
+      <Filter>Source Files\backimpact</Filter>
     </ClInclude>
     <ClInclude Include="backimpact\user_interaction.h">
-      <Filter>Header Files\backimpact</Filter>
+      <Filter>Source Files\backimpact</Filter>
     </ClInclude>
     <ClInclude Include="backimpact\transition_effect.h">
-      <Filter>Header Files\backimpact</Filter>
+      <Filter>Source Files\backimpact</Filter>
     </ClInclude>
     <ClInclude Include="backimpact\thread.h">
-      <Filter>Header Files\backimpact</Filter>
+      <Filter>Source Files\backimpact</Filter>
     </ClInclude>
     <ClInclude Include="backimpact\main.h">
-      <Filter>Header Files\backimpact</Filter>
+      <Filter>Source Files\backimpact</Filter>
     </ClInclude>
     <ClInclude Include="backimpact\image_change.h">
-      <Filter>Header Files\backimpact</Filter>
+      <Filter>Source Files\backimpact</Filter>
     </ClInclude>
     <ClInclude Include="backimpact\helper.h">
-      <Filter>Header Files\backimpact</Filter>
+      <Filter>Source Files\backimpact</Filter>
     </ClInclude>
     <ClInclude Include="backimpact\gcom.h">
-      <Filter>Header Files\backimpact</Filter>
+      <Filter>Source Files\backimpact</Filter>
     </ClInclude>
     <ClInclude Include="backimpact\enum.h">
-      <Filter>Header Files\backimpact</Filter>
+      <Filter>Source Files\backimpact</Filter>
     </ClInclude>
     <ClInclude Include="backimpact\data.h">
-      <Filter>Header Files\backimpact</Filter>
+      <Filter>Source Files\backimpact</Filter>
     </ClInclude>
     <ClInclude Include="backimpact\aaa_interface.h">
-      <Filter>Header Files\backimpact</Filter>
+      <Filter>Source Files\backimpact</Filter>
     </ClInclude>
     <ClInclude Include="backimpact\_.h">
-      <Filter>Header Files\backimpact</Filter>
+      <Filter>Source Files\backimpact</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>
