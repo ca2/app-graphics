@@ -20,9 +20,9 @@
 #include <stdio.h>
 
 
-#ifndef APPLEOS
-#define M_PI 3.14159265358979323846
-#endif
+//#ifndef APPLEOS
+//#define M_PI 3.14159265358979323846
+//#endif
 #define RAND_MAX2 65535
 int rand2()
 {
